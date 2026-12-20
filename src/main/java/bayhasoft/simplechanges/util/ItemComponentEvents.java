@@ -37,7 +37,7 @@ public class ItemComponentEvents {
         ChangeMaxStack(Items.GOLDEN_NAUTILUS_ARMOR, 16);
         ChangeMaxStack(Items.DIAMOND_NAUTILUS_ARMOR, 16);
         ChangeMaxStack(Items.NETHERITE_NAUTILUS_ARMOR, 16);
-        ChangeMaxStack(Items.WOLF_ARMOR, 16);
+        // ChangeMaxStack(Items.WOLF_ARMOR, 16); Malformed item: 'Item cannot be both damageable and stackable'
         ChangeMaxStack(Items.HARNESS.white(), 16);
         ChangeMaxStack(Items.HARNESS.orange(), 16);
         ChangeMaxStack(Items.HARNESS.magenta(), 16);

@@ -1,3 +1,6 @@
+# 0.1.9b (MC26.3)
+- Made wolf armor no longer stackable to fix a bug that made it unobtainable via crafting or commands.
+
 # 0.1.9a (MC26.3)
 - Fixed data pack error with villager trades, worlds should now be able to load
 
