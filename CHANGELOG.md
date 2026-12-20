@@ -1,3 +1,6 @@
+# 0.1.10 (MC26.4)
+- Port of 0.1.9b to 26.4
+
 # 0.1.9b (MC26.3)
 - Made wolf armor no longer stackable to fix a bug that made it unobtainable via crafting or commands.
 

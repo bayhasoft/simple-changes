@@ -15,9 +15,9 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.PoweredRailBlock;
 import net.minecraft.world.level.block.SlabBlock;
-import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.StairBlock;
 import net.minecraft.world.level.block.WallBlock;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 
@@ -52,34 +52,34 @@ public class ModBlocks {
             properties.mapColor(MapColor.COLOR_ORANGE).strength(0.8f).requiresCorrectToolForDrops() ));
 
     public static final Block OAK_WALL = registerBlock("oak_wall", WallBlock::new,
-        BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(2.0f, 3.0f).sound(SoundType.WOOD).ignitedByLava(), true);
+        BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(2.0f, 3.0f).sound(BlockSoundSets.WOOD).ignitedByLava(), true);
     public static final Block SPRUCE_WALL = registerBlock("spruce_wall", WallBlock::new,
-        BlockBehaviour.Properties.of().mapColor(MapColor.PODZOL).strength(2.0f, 3.0f).sound(SoundType.WOOD).ignitedByLava(), true);
+        BlockBehaviour.Properties.of().mapColor(MapColor.PODZOL).strength(2.0f, 3.0f).sound(BlockSoundSets.WOOD).ignitedByLava(), true);
     public static final Block BIRCH_WALL = registerBlock("birch_wall", WallBlock::new, 
-        BlockBehaviour.Properties.of().mapColor(MapColor.SAND).strength(2.0f, 3.0f).sound(SoundType.WOOD).ignitedByLava(), true);
+        BlockBehaviour.Properties.of().mapColor(MapColor.SAND).strength(2.0f, 3.0f).sound(BlockSoundSets.WOOD).ignitedByLava(), true);
     public static final Block JUNGLE_WALL = registerBlock("jungle_wall", WallBlock::new, 
-        BlockBehaviour.Properties.of().mapColor(MapColor.DIRT).strength(2.0f, 3.0f).sound(SoundType.WOOD).ignitedByLava(), true);
+        BlockBehaviour.Properties.of().mapColor(MapColor.DIRT).strength(2.0f, 3.0f).sound(BlockSoundSets.WOOD).ignitedByLava(), true);
     public static final Block ACACIA_WALL = registerBlock("acacia_wall", WallBlock::new, 
-        BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_ORANGE).strength(2.0f, 3.0f).sound(SoundType.WOOD).ignitedByLava(), true);
+        BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_ORANGE).strength(2.0f, 3.0f).sound(BlockSoundSets.WOOD).ignitedByLava(), true);
     public static final Block CHERRY_WALL = registerBlock("cherry_wall", WallBlock::new, 
-        BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_ORANGE).strength(2.0f, 3.0f).sound(SoundType.WOOD).ignitedByLava(), true);
+        BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_ORANGE).strength(2.0f, 3.0f).sound(BlockSoundSets.WOOD).ignitedByLava(), true);
     public static final Block PALE_OAK_WALL = registerBlock("pale_oak_wall", WallBlock::new, 
-        BlockBehaviour.Properties.of().mapColor(MapColor.STONE).strength(2.0f, 3.0f).sound(SoundType.WOOD).ignitedByLava(), true);
+        BlockBehaviour.Properties.of().mapColor(MapColor.STONE).strength(2.0f, 3.0f).sound(BlockSoundSets.WOOD).ignitedByLava(), true);
     public static final Block DARK_OAK_WALL = registerBlock("dark_oak_wall", WallBlock::new,
-        BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BROWN).strength(2.0f, 3.0f).sound(SoundType.WOOD).ignitedByLava(), true);
+        BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BROWN).strength(2.0f, 3.0f).sound(BlockSoundSets.WOOD).ignitedByLava(), true);
     public static final Block MANGROVE_WALL = registerBlock("mangrove_wall", WallBlock::new,
-        BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_RED).strength(2.0f, 3.0f).sound(SoundType.WOOD).ignitedByLava(), true);
+        BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_RED).strength(2.0f, 3.0f).sound(BlockSoundSets.WOOD).ignitedByLava(), true);
     public static final Block POPLAR_WALL = registerBlock("poplar_wall", WallBlock::new,
-            BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_LIGHT_GRAY).strength(2.0f, 3.0f).sound(SoundType.WOOD).ignitedByLava(), true);
+            BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_LIGHT_GRAY).strength(2.0f, 3.0f).sound(BlockSoundSets.WOOD).ignitedByLava(), true);
     public static final Block BAMBOO_WALL = registerBlock("bamboo_wall", WallBlock::new, 
-        BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_YELLOW).strength(2.0f, 3.0f).sound(SoundType.WOOD).ignitedByLava(), true);
+        BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_YELLOW).strength(2.0f, 3.0f).sound(BlockSoundSets.WOOD).ignitedByLava(), true);
     public static final Block CRIMSON_WALL = registerBlock("crimson_wall", WallBlock::new,
-        BlockBehaviour.Properties.of().mapColor(MapColor.CRIMSON_STEM).strength(2.0f, 3.0f).sound(SoundType.NETHER_WOOD), true);
+        BlockBehaviour.Properties.of().mapColor(MapColor.CRIMSON_STEM).strength(2.0f, 3.0f).sound(BlockSoundSets.NETHER_WOOD), true);
     public static final Block WARPED_WALL = registerBlock("warped_wall", WallBlock::new,
-        BlockBehaviour.Properties.of().mapColor(MapColor.WARPED_STEM).strength(2.0f, 3.0f).sound(SoundType.NETHER_WOOD), true);
+        BlockBehaviour.Properties.of().mapColor(MapColor.WARPED_STEM).strength(2.0f, 3.0f).sound(BlockSoundSets.NETHER_WOOD), true);
 
     public static final Block COPPER_RAIL = registerBlock("copper_rail" , PoweredRailBlock::new,
-        BlockBehaviour.Properties.of().noCollision().strength(0.7F).sound(SoundType.METAL),true);
+        BlockBehaviour.Properties.of().noCollision().strength(0.7F).sound(BlockSoundSets.METAL),true);
 
     
 
